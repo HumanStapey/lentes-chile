@@ -14,7 +14,7 @@ desarrollo a medida que hice sobre un tema base, no ser un producto de venta.
 
 ---
 
-## El aporte propio (lo que vale la pena mirar)
+## El aporte propio
 
 La pieza central del trabajo es un **catálogo dinámico de lentes** que carga el
 contenido de cada "equipo" (set de lentes) **vía AJAX**, sin recargar la página,
@@ -27,13 +27,6 @@ funcionara bien dentro de un block theme:
   *Cover* y sus bloques internos) se renderizan exactamente como en el frontend.
   Ver [`functions.php`](lentes-chile/functions.php) (acciones `lens_pattern` y las
   rutas REST `lens/v1/...`).
-- **Carga de CSS/JS del carrusel inyectado.** Cuando el markup llega por AJAX, el
-  plugin del carrusel (Superb Addons) no encola su JS ni su CSS. Se forzó la carga
-  de los estilos de bloques (`should_load_separate_*_block_assets` en `false`,
-  `wp-block-library`) y se **re-inicializa el carrusel** sobre el markup ya
-  inyectado, reusando las clases exactas del plugin y acotando la lógica al panel
-  del catálogo para no pisar la inicialización nativa en `/patron/`. Ver
-  [`assets/js/lents-tabs.js`](lentes-chile/assets/js/lents-tabs.js) (`initCarousel`).
 - **Estado y navegación del catálogo en el cliente.** Drawer responsive, estado
   persistido en `localStorage`/`sessionStorage`, sincronización con la URL
   (`?lens=`, `?cat=`) y restauración al recargar. Todo en `lents-tabs.js`.
@@ -111,8 +104,7 @@ En `functions.php`, los bloques claramente heredados son el registro de TGMPA
 1. Copiar la carpeta `lentes-chile/` dentro de `wp-content/themes/` de una
    instalación de WordPress 6.9+.
 2. Activar el tema desde **Apariencia → Temas**.
-3. Para el catálogo bilingüe completo hace falta **Polylang** y el plugin **Superb
-   Addons**, además del contenido (páginas y bloques sincronizados) que vive en la
+3. Para el catálogo bilingüe completo hace falta **Polylang**, además del contenido (páginas y bloques sincronizados) que vive en la
    base de datos del sitio original. Sin ese contenido, el tema se activa igual,
    pero el catálogo no tendrá datos que mostrar.
 
