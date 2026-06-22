@@ -1,0 +1,38 @@
+# === Sistema operativo ===
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# === Editores / IDEs ===
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.code-workspace
+
+# === Logs y temporales ===
+*.log
+*.bak
+*.tmp
+*~
+
+# === Dependencias de build (no aplica hoy, pero por si se agrega tooling) ===
+node_modules/
+npm-debug.log*
+yarn-error.log
+
+# === Entornos y credenciales (nunca subir) ===
+.env
+.env.*
+wp-config.php
+
+# === Volcados de base de datos / backups ===
+*.sql
+*.sqlite
+*.zip
+*.tar
+*.tar.gz
+
+# NOTA: inc/vendor/ SÍ se versiona a propósito (autoloader de Composer
+# heredado del tema base, necesario para que el tema funcione).

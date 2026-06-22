@@ -1,0 +1,17 @@
+/*
+Theme Name: Lentes Chile
+Theme URI: https://github.com/HumanStapey/lentes-chile
+Author: HumanStapey
+Author URI: https://github.com/HumanStapey
+Description: Tema de bloques (FSE) para un catálogo bilingüe de lentes cinematográficos, con un catálogo dinámico que carga block patterns vía AJAX. Trabajo derivado del tema The Photograph (SuperbThemes, GPLv3+).
+Requires at least: 6.9
+Tested up to: 6.9
+Requires PHP: 7.0
+Version: 1.0
+License: GNU General Public License v3 or later
+License URI: https://www.gnu.org/licenses/gpl-3.0.html
+Text Domain: lentes-chile
+Tags: photography, portfolio, blog, grid-layout, one-column, two-columns, three-columns, four-columns, right-sidebar, block-patterns, block-styles, buddypress, custom-background, custom-colors, custom-header, custom-logo, custom-menu, editor-style, featured-image-header, featured-images, footer-widgets, front-page-post-form, full-site-editing, full-width-template, rtl-language-support, sticky-post, style-variations, template-editing, threaded-comments, translation-ready, wide-blocks
+*/
+.lens-panel { overflow: visible; }
+.lens-panel.is-loading { opacity: .6; pointer-events: none; }
